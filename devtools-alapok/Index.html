@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTools gyakorló oldal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            margin: 0;
+            padding: 24px;
+        }
+
+        .card {
+            max-width: 700px;
+            background-color: white;
+            border: 2px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 0 auto;
+        }
+
+        .highlight {
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 14px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        .message {
+            margin-top: 14px;
+            font-weight: bold;
+        }
+    </style>
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="card">
+        <h1 id="mainTitle">DevTools gyakorló oldal</h1>
+        <p>Ez egy egyszerű oldal, amelyen kipróbáljuk a böngésző fejlesztőeszközeit.</p>
+        <p class="highlight">Ezt a szöveget CSS szabály formázza.</p>
+
+        <button id="testButton">Kattints rám</button>
+        <p id="messageText" class="message">Még nem kattintottál a gombra.</p>
+    </main>
+
+</body>
+</html>
